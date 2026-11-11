@@ -1,0 +1,9 @@
+{
+  "checked_on": "2026-11-11",
+  "platform": "codex",
+  "core": "operate-bs-unreal_codex-core",
+  "behavior_scope": "Bounded synthetic writing checks; no native Claude model or live application certification",
+  "source_sha256": {
+    "operate-bs-unreal": "39c7fd0dce97e1dd814afd2f49c78dab171d95b52e315c9c40d66a504c97c9bd"
+  }
+}
